@@ -50,7 +50,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "customize-cra": "^1.0.0",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "overrides": {
     "react-router": "^8.5.3"
